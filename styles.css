@@ -1,0 +1,872 @@
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+
+.inter-400 {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.inter-600 {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.inter-700 {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.inter-normal {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+
+body {
+    background-color: hsl(0, 23%, 95%)
+}
+
+.social-profile-link-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: hsl(0, 0%, 12%);
+    margin: 100px 550px 150px 550px;
+    border-radius: 20px;
+    padding: 50px;
+
+
+}
+
+.social-profile-link-container  p {
+    text-align: center;
+}
+
+.social-profile-link {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    color: white;
+
+}
+
+img[src*="avatar-jessica.jpeg"] {
+    width: 120px;
+    height: 100%;
+    border-radius: 50%;
+}
+
+.london {
+    color: hsl(75, 94%, 57%);
+}
+
+.external-link-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    flex-direction: column;
+    margin-top: 20px;
+}
+
+.github-container button {
+    background-color: hsl(0, 0%, 20%);
+    padding: 15px 130px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 8px;
+    color: white;
+    border-style: none;
+
+}
+
+.frontend-mentor-container button {
+    background-color: hsl(0, 0%, 20%);
+    padding: 15px 95px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 8px;
+    color: white;
+    border-style: none;
+
+}
+
+
+.linkedin-container button {
+    background-color: hsl(0, 0%, 20%);
+    padding: 15px 125px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 8px;
+    color: white;
+    border-style: none;
+
+}
+
+.twitter-container button {
+    background-color: hsl(0, 0%, 20%);
+    padding: 15px 135px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 8px;
+    color: white;
+    border-style: none;
+
+}
+
+
+.instagram-container button {
+    background-color: hsl(0, 0%, 20%);
+    padding: 15px 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 8px;
+    color: white;
+    border-style: none;
+}
+
+button:hover {
+    background-color: yellow;
+    color: black;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+
+
+
+@media (min-width: 320px) {
+     body {
+        background-color: hsl(0, 0%, 8%)
+    }
+
+    .social-profile-link-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        background-color: hsl(0, 0%, 12%);
+        margin: 10px 10px 10px 10px;
+        border-radius: 20px;
+        padding: 50px;
+
+
+    }
+
+    .social-profile-link-container  p {
+        text-align: center;
+    }
+
+    .social-profile-link {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+        color: white;
+
+    }
+
+     .social-profile-link > h4{
+    text-align: center;
+
+    }
+
+    .social-img {
+        display: flex;
+        justify-content: center;
+        gap: 4px;
+    }
+
+    img[src*="avatar-jessica.jpeg"] {
+        width: 120px;
+        height: 100%;
+        border-radius: 50%;
+    }
+
+
+    .london {
+        color: hsl(75, 94%, 57%);
+    }
+
+    .external-link-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        flex-direction: column;
+        margin-top: 20px;
+    }
+
+    .github-container button {
+        background-color: hsl(0, 0%, 20%);
+        padding: 15px 98px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        border-radius: 8px;
+        color: white;
+        border-style: none;
+
+    }
+
+    .frontend-mentor-container button {
+        background-color: hsl(0, 0%, 20%);
+        padding: 15px 61px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        border-radius: 8px;
+        color: white;
+        border-style: none;
+
+    }
+
+
+    .linkedin-container button {
+        background-color: hsl(0, 0%, 20%);
+        padding: 15px 90px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        border-radius: 8px;
+        color: white;
+        border-style: none;
+
+    }
+
+    .twitter-container button {
+        background-color: hsl(0, 0%, 20%);
+        padding: 15px 96px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        border-radius: 8px;
+        color: white;
+        border-style: none;
+
+    }
+
+
+    .instagram-container button {
+        background-color: hsl(0, 0%, 20%);
+        padding: 15px 85px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        border-radius: 8px;
+        color: white;
+        border-style: none;
+    }
+
+    button:hover {
+        background-color: yellow;
+        color: black;
+    }
+
+    a {
+        text-decoration: none;
+        color: white;
+    }
+
+}
+
+
+@media (min-width: 450px) {
+    body {
+        background-color: hsl(0, 0%, 8%)
+    }
+
+    .social-profile-link-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        background-color: hsl(0, 0%, 12%);
+        margin: 20px 190px 20px 190px;
+        border-radius: 20px;
+        padding: 50px;
+
+
+    }
+
+    .social-profile-link-container  p {
+        text-align: center;
+    }
+
+    .social-profile-link {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+        color: white;
+
+    }
+
+     .social-profile-link > h4{
+    text-align: center;
+
+    }
+
+    .social-img {
+        display: flex;
+        justify-content: center;
+        gap: 4px;
+    }
+
+    img[src*="avatar-jessica.jpeg"] {
+        width: 120px;
+        height: 100%;
+        border-radius: 50%;
+    }
+
+
+    .london {
+        color: hsl(75, 94%, 57%);
+    }
+
+    .external-link-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        flex-direction: column;
+        margin-top: 20px;
+    }
+
+    .github-container button {
+        background-color: hsl(0, 0%, 20%);
+        padding: 15px 98px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        border-radius: 8px;
+        color: white;
+        border-style: none;
+
+    }
+
+    .frontend-mentor-container button {
+        background-color: hsl(0, 0%, 20%);
+        padding: 15px 62px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        border-radius: 8px;
+        color: white;
+        border-style: none;
+
+    }
+
+
+    .linkedin-container button {
+        background-color: hsl(0, 0%, 20%);
+        padding: 15px 90px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        border-radius: 8px;
+        color: white;
+        border-style: none;
+
+    }
+
+    .twitter-container button {
+        background-color: hsl(0, 0%, 20%);
+        padding: 15px 96px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        border-radius: 8px;
+        color: white;
+        border-style: none;
+
+    }
+
+
+    .instagram-container button {
+        background-color: hsl(0, 0%, 20%);
+        padding: 15px 85px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        border-radius: 8px;
+        color: white;
+        border-style: none;
+    }
+
+    button:hover {
+        background-color: yellow;
+        color: black;
+    }
+
+    a {
+        text-decoration: none;
+        color: white;
+    }
+
+}
+
+
+@media (min-width: 787px) {
+    body {
+        background-color: hsl(0, 0%, 8%)
+    }
+
+    .social-profile-link-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        background-color: hsl(0, 0%, 12%);
+        margin: 20px 190px 20px 190px;
+        border-radius: 20px;
+        padding: 50px;
+
+
+    }
+
+    .social-profile-link-container  p {
+        text-align: center;
+    }
+
+    .social-profile-link {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+        color: white;
+
+    }
+
+     .social-profile-link > h4{
+    text-align: center;
+
+    }
+
+    .social-img {
+        display: flex;
+        justify-content: center;
+        gap: 4px;
+    }
+
+    img[src*="avatar-jessica.jpeg"] {
+        width: 120px;
+        height: 100%;
+        border-radius: 50%;
+    }
+
+
+    .london {
+        color: hsl(75, 94%, 57%);
+    }
+
+    .external-link-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        flex-direction: column;
+        margin-top: 20px;
+    }
+
+    .github-container button {
+        background-color: hsl(0, 0%, 20%);
+        padding: 15px 98px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        border-radius: 8px;
+        color: white;
+        border-style: none;
+
+    }
+
+    .frontend-mentor-container button {
+        background-color: hsl(0, 0%, 20%);
+        padding: 15px 62px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        border-radius: 8px;
+        color: white;
+        border-style: none;
+
+    }
+
+
+    .linkedin-container button {
+        background-color: hsl(0, 0%, 20%);
+        padding: 15px 90px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        border-radius: 8px;
+        color: white;
+        border-style: none;
+
+    }
+
+    .twitter-container button {
+        background-color: hsl(0, 0%, 20%);
+        padding: 15px 96px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        border-radius: 8px;
+        color: white;
+        border-style: none;
+
+    }
+
+
+    .instagram-container button {
+        background-color: hsl(0, 0%, 20%);
+        padding: 15px 85px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        border-radius: 8px;
+        color: white;
+        border-style: none;
+    }
+
+    button:hover {
+        background-color: yellow;
+        color: black;
+    }
+
+    a {
+        text-decoration: none;
+        color: white;
+    }
+
+}
+
+
+
+@media (min-width: 1440px) {
+   body {
+        background-color: hsl(0, 0%, 8%)
+    }
+
+    .social-profile-link-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        background-color: hsl(0, 0%, 12%);
+        margin: 20px 400px 20px 400px;
+        border-radius: 20px;
+        padding: 50px;
+
+
+    }
+
+    .social-profile-link-container  p {
+        text-align: center;
+    }
+
+    .social-profile-link {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+        color: white;
+
+    }
+
+     .social-profile-link > h4{
+    text-align: center;
+
+    }
+
+    .social-img {
+        display: flex;
+        justify-content: center;
+        gap: 4px;
+    }
+
+    img[src*="avatar-jessica.jpeg"] {
+        width: 120px;
+        height: 100%;
+        border-radius: 50%;
+    }
+
+
+    .london {
+        color: hsl(75, 94%, 57%);
+    }
+
+    .external-link-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        flex-direction: column;
+        margin-top: 20px;
+    }
+
+    .github-container button {
+        background-color: hsl(0, 0%, 20%);
+        padding: 15px 98px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        border-radius: 8px;
+        color: white;
+        border-style: none;
+
+    }
+
+    .frontend-mentor-container button {
+        background-color: hsl(0, 0%, 20%);
+        padding: 15px 62px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        border-radius: 8px;
+        color: white;
+        border-style: none;
+
+    }
+
+
+    .linkedin-container button {
+        background-color: hsl(0, 0%, 20%);
+        padding: 15px 90px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        border-radius: 8px;
+        color: white;
+        border-style: none;
+
+    }
+
+    .twitter-container button {
+        background-color: hsl(0, 0%, 20%);
+        padding: 15px 96px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        border-radius: 8px;
+        color: white;
+        border-style: none;
+
+    }
+
+
+    .instagram-container button {
+        background-color: hsl(0, 0%, 20%);
+        padding: 15px 85px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        border-radius: 8px;
+        color: white;
+        border-style: none;
+    }
+
+    button:hover {
+        background-color: yellow;
+        color: black;
+    }
+
+    a {
+        text-decoration: none;
+        color: white;
+    }
+
+}
+
+@media (min-width: 1500px) {
+       body {
+        background-color: hsl(0, 0%, 8%)
+    }
+
+    .social-profile-link-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        background-color: hsl(0, 0%, 12%);
+        margin: 20px 500px 20px 500px;
+        border-radius: 20px;
+        padding: 50px;
+
+
+    }
+
+    .social-profile-link-container  p {
+        text-align: center;
+    }
+
+    .social-profile-link {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+        color: white;
+
+    }
+
+     .social-profile-link > h4{
+    text-align: center;
+
+    }
+
+    .social-img {
+        display: flex;
+        justify-content: center;
+        gap: 4px;
+    }
+
+    img[src*="avatar-jessica.jpeg"] {
+        width: 120px;
+        height: 100%;
+        border-radius: 50%;
+    }
+
+
+    .london {
+        color: hsl(75, 94%, 57%);
+    }
+
+    .external-link-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        flex-direction: column;
+        margin-top: 20px;
+    }
+
+    .github-container button {
+        background-color: hsl(0, 0%, 20%);
+        padding: 15px 98px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        border-radius: 8px;
+        color: white;
+        border-style: none;
+
+    }
+
+    .frontend-mentor-container button {
+        background-color: hsl(0, 0%, 20%);
+        padding: 15px 62px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        border-radius: 8px;
+        color: white;
+        border-style: none;
+
+    }
+
+
+    .linkedin-container button {
+        background-color: hsl(0, 0%, 20%);
+        padding: 15px 90px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        border-radius: 8px;
+        color: white;
+        border-style: none;
+
+    }
+
+    .twitter-container button {
+        background-color: hsl(0, 0%, 20%);
+        padding: 15px 96px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        border-radius: 8px;
+        color: white;
+        border-style: none;
+
+    }
+
+
+    .instagram-container button {
+        background-color: hsl(0, 0%, 20%);
+        padding: 15px 85px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        border-radius: 8px;
+        color: white;
+        border-style: none;
+    }
+
+    button:hover {
+        background-color: yellow;
+        color: black;
+    }
+
+    a {
+        text-decoration: none;
+        color: white;
+    }
+
+}
